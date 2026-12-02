@@ -3,3 +3,8 @@
 .password-field{position:relative;display:block;min-width:0}.password-field input{display:block;width:100%;padding-right:44px}.password-eye{position:absolute;right:4px;top:50%;transform:translateY(-50%);display:grid;place-items:center;width:36px;height:36px;padding:0;background:transparent;color:#64748b;border:0;border-radius:5px}.password-eye:hover{color:#18283c;background:#f1f5f9}.password-eye:focus-visible{outline:2px solid #176c62;outline-offset:-2px}
 
 .metrics{grid-template-columns:repeat(3,1fr)}nav,.actions{flex-wrap:wrap}.login #register-toggle{margin-top:12px;width:100%}
+
+.audit-red{color:#b42318}.audit-table .audit-sku{white-space:normal;overflow-wrap:anywhere;min-width:150px;max-width:240px}.audit-table .audit-note{white-space:normal;overflow-wrap:anywhere;min-width:100px;max-width:220px}.audit-table td{vertical-align:middle}.audit-table th{white-space:nowrap}
+.sort-header{display:inline-flex;align-items:center;gap:6px;padding:0;background:transparent;color:inherit;font:inherit;font-weight:600;border-radius:2px;white-space:nowrap}.sort-header:hover{color:#176c62}.sort-header:focus-visible{outline:2px solid #176c62;outline-offset:3px}.sort-arrow{font-size:10px;color:#8291a1;letter-spacing:-2px}th[aria-sort=ascending] .sort-arrow,th[aria-sort=descending] .sort-arrow{color:#176c62;letter-spacing:0}.template-download{display:inline-block;color:#176c62;font-weight:600;text-decoration:none}.template-download:hover{text-decoration:underline}
+
+.delete-location{background:#fff;color:#b42318;border:1px solid #e7b8b4}.delete-location:disabled{opacity:.45;cursor:not-allowed}
