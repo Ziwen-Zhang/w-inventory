@@ -8,3 +8,5 @@
 .sort-header{display:inline-flex;align-items:center;gap:6px;padding:0;background:transparent;color:inherit;font:inherit;font-weight:600;border-radius:2px;white-space:nowrap}.sort-header:hover{color:#176c62}.sort-header:focus-visible{outline:2px solid #176c62;outline-offset:3px}.sort-arrow{font-size:10px;color:#8291a1;letter-spacing:-2px}th[aria-sort=ascending] .sort-arrow,th[aria-sort=descending] .sort-arrow{color:#176c62;letter-spacing:0}.template-download{display:inline-block;color:#176c62;font-weight:600;text-decoration:none}.template-download:hover{text-decoration:underline}
 
 .delete-location{background:#fff;color:#b42318;border:1px solid #e7b8b4}.delete-location:disabled{opacity:.45;cursor:not-allowed}
+
+.import-target{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:12px 14px;margin:0 0 16px;border:1px solid #a7d5c9;border-radius:8px;background:#edf8f4;color:#176c62}.import-target small,.import-target strong{display:block;color:inherit}.import-target strong{margin-top:4px;font-size:17px;overflow-wrap:anywhere}.import-target.import-destroy{background:#fff4e5;border-color:#e8b978;color:#92400e}
